@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glows AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        GLOWS<span class="logo-ai">AI</span>
+      </div>
+
+      <button class="new-chat" id="newChat">＋ New chat</button>
+
+      <p class="side-heading">WORKSPACE</p>
+
+      <nav class="navigation">
+        <button class="nav-item active" data-page="chat">
+          <span>✧</span> AI Chat
+        </button>
+        <button class="nav-item" data-page="coding">
+          <span>⌘</span> Coding
+        </button>
+        <button class="nav-item" data-page="writing">
+          <span>✎</span> Writing
+        </button>
+        <button class="nav-item" data-page="files">
+          <span>▧</span> Image & Files
+        </button>
+        <button class="nav-item" data-page="research">
+          <span>⌕</span> Research
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="profile">
+          <div class="avatar">G</div>
+          <div>
+            <strong>Guest User</strong>
+            <small>Free plan</small>
+          </div>
+          <span class="profile-menu">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-logo">✦ GLOWS AI</div>
+        <span class="model-label">GLOWS AI <span>PREVIEW</span></span>
+        <button class="upgrade-button">✦ Upgrade</button>
+      </header>
+
+      <section class="content" id="pageContent">
+        <div class="welcome">
+          <div class="glow-orb">✦</div>
+          <p class="eyebrow">YOUR AI WORKSPACE</p>
+          <h1>What can I help you <span>create?</span></h1>
+          <p class="subtitle">
+            One workspace. Endless possibilities.
+            Start a conversation or choose a tool below.
+          </p>
+        </div>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Help me write a Python program">
+            <span>⌘</span>
+            <strong>Write some code</strong>
+            <small>Build something amazing</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Help me write a story">
+            <span>✎</span>
+            <strong>Create something</strong>
+            <small>Stories, essays and ideas</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Help me research a topic">
+            <span>⌕</span>
+            <strong>Research a topic</strong>
+            <small>Explore new information</small>
+          </button>
+
+          <button class="suggestion" data-prompt="I want to analyse a file">
+            <span>▧</span>
+            <strong>Analyse a file</strong>
+            <small>Work with your documents</small>
+          </button>
+        </div>
+
+        <div class="chat-area">
+          <div class="chat-messages" id="chatMessages">
+            <div class="assistant-message">
+              <div class="message-avatar">✦</div>
+              <div>
+                <strong>Glows AI</strong>
+                <p>Hey! Welcome to Glows AI. What are we working on today?</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="composer">
+            <textarea
+              id="promptInput"
+              placeholder="Message Glows AI..."
+              rows="1"
+            ></textarea>
+            <div class="composer-bottom">
+              <span class="composer-hint">AI workspace preview</span>
+              <button id="sendButton" aria-label="Send message">↑</button>
+            </div>
+          </div>
+          <p class="disclaimer">
+            Glows AI is a work in progress. AI features will be connected later.
+          </p>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

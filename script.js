@@ -138,3 +138,7 @@ newChatButton.addEventListener("click", () => {
   );
   promptInput.value = "";
 });
+addMessage(
+  "The Glows AI interface is working! The AI model has not been connected yet. That comes in a later stage.",
+  "assistant"
+);
